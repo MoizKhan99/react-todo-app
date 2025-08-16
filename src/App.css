@@ -1,0 +1,138 @@
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Input + Button container */
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+  flex-wrap: wrap; /* Mobile pe wrap hoga */
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Input style */
+.input-group input {
+  flex: 1;
+  min-width: 200px;
+  max-width: 400px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+.input-group input:focus {
+  border-color: #007bff;
+  box-shadow: 0px 0px 4px rgba(0, 123, 255, 0.4);
+}
+
+/* Button styles */
+.input-group button {
+  padding: 10px 15px;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap; /* Button text wrap na ho */
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Button colors */
+.input-group button:nth-of-type(1) {
+  background-color: #007bff;
+  color: white;
+}
+
+.input-group button:nth-of-type(2) {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Todo item container */
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.05);
+  max-width: 600px;
+  word-wrap: break-word;
+  word-break: break-word;
+}
+
+/* Todo text */
+.todo-item li {
+  list-style: none;
+  font-size: 16px;
+  flex: 1;
+  word-wrap: break-word;
+  word-break: break-word;
+  white-space: normal;
+}
+
+/* Buttons inside todos */
+.todo-item button {
+  margin-left: 5px;
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.todo-item button:nth-of-type(1) {
+  background-color: #007bff;
+  color: white;
+}
+
+.todo-item button:nth-of-type(2) {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* ✅ Responsive design */
+@media (max-width: 767px) {
+  .input-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .input-group input{
+    width: 100%;
+  }
+
+  .input-group button {
+    width: 100PX;
+  }
+  .todo-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .todo-item button {
+    margin: 5px 5px 0 0;
+  }
+}
